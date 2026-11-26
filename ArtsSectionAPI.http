@@ -1,0 +1,6 @@
+@ArtsSectionAPI_HostAddress = http://localhost:5142
+
+GET {{ArtsSectionAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
