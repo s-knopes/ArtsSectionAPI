@@ -2,6 +2,17 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
+builder.Services.AddCors(option =>
+{
+    option.AddPolicy("AllowArtsSectionFrontend", policy =>
+    {
+        // ToDo: eventually need to switch to actual domain
+        policy.WithOrigins("http://localhost:4200")
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
+});
+
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
@@ -15,6 +26,9 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+// policy for communicating with frontend
+// app.UseCors("AllowArtsSectionFrontend");
 
 app.UseAuthorization();
 
