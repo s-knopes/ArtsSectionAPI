@@ -28,7 +28,7 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 
 // policy for communicating with frontend
-// app.UseCors("AllowArtsSectionFrontend");
+app.UseCors("AllowArtsSectionFrontend");
 
 app.UseAuthorization();
 
