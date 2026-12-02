@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4441e4ca3a7f607b8327fb5ea148fb19e56de81e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6af1dfe3c64a9ac3690ae25635c4987df94ed033")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
