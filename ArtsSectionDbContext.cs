@@ -4,13 +4,13 @@ public class ArtsSectionDbContext : DbContext
 {
     public ArtsSectionDbContext(DbContextOptions<ArtsSectionDbContext> options) : base(options) {}
 
-    public DbSet<User> Users { get; set; }
+    public DbSet<AppUser> AppUsers { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        modelBuilder.Entity<User>(entity =>
+        modelBuilder.Entity<AppUser>(entity =>
         {
-            entity.ToTable("user", "public");
+            entity.ToTable("appuser", "public");
         });
     }
 }

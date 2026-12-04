@@ -9,16 +9,22 @@ public class ProfileRepo : IProfileRepo
 
     public ProfileDto CreateUser()
     {
-        User user = new User
+        AppUser user = new AppUser
         {
-            Id = 1,
-            FirstName = "samuel",
-            LastName = "knopes"
+            id = 1,
+            firstname = "samuel",
+            lastname = "knopes"
         };
 
-        _context.Users.Add(user);
+        _context.AppUsers.Add(user);
         _context.SaveChanges();
 
         return new ProfileDto{FirstName = "sam", LastName = "knopes"};
+    }
+
+    public ProfileDto GetSamProfile()
+    {
+        var samProfile = _context.AppUsers.First(x => x.id == 1);
+        return new ProfileDto{FirstName = samProfile.firstname, LastName = samProfile.lastname};
     }
 }

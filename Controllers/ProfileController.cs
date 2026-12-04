@@ -15,13 +15,6 @@ public class ProfileController : ControllerBase
     public ProfileDto GetProfile()
     {
 
-        _profileService.CreateUser();
-        ProfileDto dto = new ProfileDto
-        {
-            FirstName = "Samuel",
-            LastName = "Knopes"
-        };
-
-        return dto;
+        return _profileService.GetSamProfile();
     }
 }

@@ -9,4 +9,9 @@ public class ProfileService : IProfileService
     {
         return _profileRepo.CreateUser();
     }
+
+    public ProfileDto GetSamProfile()
+    {
+        return _profileRepo.GetSamProfile();
+    }
 }
