@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("fbfdd8bf-3dbc-44b6-8484-0684c60ca661")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+749a4b508a9fa009141b618649984dfaca9e6f62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb9c4854ddc68293434134003071c6bcc9caaa5b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

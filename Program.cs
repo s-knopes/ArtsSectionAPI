@@ -1,3 +1,4 @@
+using System.Net.Http.Headers;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -28,6 +29,15 @@ builder.Services.AddOpenApi();
 
 builder.Services.AddScoped<IProfileRepo, ProfileRepo>();
 builder.Services.AddScoped<IProfileService, ProfileService>();
+
+builder.Services.AddHttpClient<IFilmService, FilmService>(client =>
+{
+    client.BaseAddress = new Uri("https://api.themoviedb.org/3/");
+    client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue(
+        "Bearer",
+        builder.Configuration["Tmdb:ReadAccessToken"]
+    );
+});
 
 var app = builder.Build();
 
