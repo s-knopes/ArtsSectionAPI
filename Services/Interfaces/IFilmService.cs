@@ -1,4 +1,4 @@
 public interface IFilmService
 {
-    Task<List<TmdbMovie>> GetPopularFilms(string url, CancellationToken token);
+    Task<IList<TmdbMovie>> GetPopularFilms(string url, CancellationToken token);
 }

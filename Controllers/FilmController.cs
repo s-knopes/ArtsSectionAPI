@@ -11,9 +11,11 @@ public class FilmController : ControllerBase
     
     [HttpGet]
     [Route("api/film/popular")]
-    public async Task<List<TmdbMovie>> GetPopularFilms(CancellationToken token = default)
+    public async Task<IList<TmdbMovie>> GetPopularFilms(CancellationToken token = default)
     {
         var url = $"https://api.themoviedb.org/3/search/movie?query=pulp";
+
+        Console.WriteLine("IN HERE THE FILM METHOD");
 
         return await _filmService.GetPopularFilms(url, token);
     }

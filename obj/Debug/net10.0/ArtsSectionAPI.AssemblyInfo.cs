@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb9c4854ddc68293434134003071c6bcc9caaa5b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69336187286f9923cbe80ea59fb65cca3744eca4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArtsSectionAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

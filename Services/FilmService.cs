@@ -7,7 +7,7 @@ public class FilmService : IFilmService
         _client = client;
     }
             
-    public async Task<List<TmdbMovie>> GetPopularFilms(string url, CancellationToken token)
+    public async Task<IList<TmdbMovie>> GetPopularFilms(string url, CancellationToken token)
     {
         var response = await _client.GetAsync(url, token);
 
